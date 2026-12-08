@@ -1,0 +1,13 @@
+{
+  "name": "jj-discipline-guard",
+  "owner": {
+    "name": "Noah Silvera"
+  },
+  "plugins": [
+    {
+      "name": "jj-discipline-guard",
+      "source": "./",
+      "description": "PreToolUse hook that blocks unsafe Jujutsu (jj) commands from AI sessions: subagent history rewrites, bare squash, split without a message, workspace add inside a session, bodiless commit messages."
+    }
+  ]
+}
